@@ -1,4 +1,4 @@
-![010170](https://user-images.githubusercontent.com/38873935/66767410-58865780-ee7e-11e9-9dce-c6bac436bada.jpg)
+<img src="https://user-images.githubusercontent.com/38873935/66767410-58865780-ee7e-11e9-9dce-c6bac436bada.jpg" alt="Image of girl" width="200"/>
 
 Claire is 17 years old and a junior in high school. She also works as a barista making minimum wage at a coffee shop on the weekends and any days she has off from school. She lives at the center of a large city and commutes frequently to school, her friends' houses, work, and finally home. Claire also loves nature and tries to experience nature for herself whenever she can by travelling and going on hikes as often as possible. She's particularly interested in learning about animals and loves visiting museums and zoos during her free time.
 
