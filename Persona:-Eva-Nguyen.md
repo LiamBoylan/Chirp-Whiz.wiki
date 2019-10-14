@@ -21,3 +21,5 @@ Needs & Goals:
 - Sometimes, Eva wishes that there was an easier, faster way to find fun facts about a bird she has never heard of
 - Eva's club loves going on trips to see birds in nature but they can't go outside for 1/4 of the school year due to the weather; on days like these they wish to bring birds to school but they have no such budget
 - Eva's dream is to know about all the birds in the world and maybe pursue a career as a traveling ornithologist
+
+AUTHOR OF DRAFT: Zohora Noor
