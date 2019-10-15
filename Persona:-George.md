@@ -1,6 +1,6 @@
 **Author of the draft: Hangill Chong**
 
-![](https://drive.google.com/uc?export=view&id=1Fj0dw6OvCVoKxzDyiRpQlFkt3EkKWgzM)
+<img src="https://drive.google.com/uc?export=view&id=1Fj0dw6OvCVoKxzDyiRpQlFkt3EkKWgzM" width="200"/>
 
 ## Fact & Demographics
 * George is 20 years old and has a younger sister with working parents
