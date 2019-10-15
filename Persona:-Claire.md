@@ -5,3 +5,5 @@ Claire is 17 years old and a junior in high school. She also works as a barista 
 Ever since she started her junior year of high school, Claire has been extra busy. She's been researching colleges and making sure to get the best grades possible in her classes to prepare for college applications. She also has been taking on extra hours at work to save up enough money for a trip to Europe with her friends. Claire misses the trips she used to take out of the city to hiking trails and forests upstate. She particularly misses the exciting trip she took over the summer with her family to South America where she managed to see a few exotic birds in the rain-forests.
 
 Claire wishes for a way to experience nature and learn about animals in a convenient and easily accessible way. She doesn't have the time to travel during the school year and hates waiting until the following summer to have the free time to pursue her interests. She wants an easy and comfortable way to experience lots of different species of animals throughout her busy schedule.
+
+**Author: Liam Boylan**
