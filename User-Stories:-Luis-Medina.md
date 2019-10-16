@@ -5,6 +5,6 @@
 * As a learner, I want a visual feedback of my progress to see how much I've learned and progressed.
 * As a nature lover, I want to look up the location of my vacation destination so I can know what birds will be there and what to expect.
 * As a learner, I want to set a time duration of quizzes so that it best fits my schedule.
-* As a user, I want to have the ability to favorite different types of birds so I can view pictures and bird calls without remembering their names or looking them up in the glossary.
+* As a user, I want to have the ability to favorite different types of birds so I can lookup those birds again with ease.
 * As a bird lover, I want to see which bird is the most popular among users so I may one day see it in person.
-*
+* As a user, I want to 
