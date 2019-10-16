@@ -7,4 +7,4 @@
 * As a learner, I want to set a time duration of quizzes so that it best fits my schedule.
 * As a user, I want to have the ability to favorite different types of birds so I can lookup those birds again with ease.
 * As a bird lover, I want to see which bird is the most popular among users so I may one day see it in person.
-* As a user, I want to 
+* As a nature lover, I want to know what 
