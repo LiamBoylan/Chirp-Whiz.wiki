@@ -1,6 +1,8 @@
 ![](https://kyfzaxgdsxt7q8ekbpetqw-on.drv.tw/freeCodeCamp/David1.jpg)
 
-**Facts & Demographics:**
+**Facts & Demographics**
+
+***
 
 * Accountant in New York City, NY
 
@@ -18,15 +20,19 @@
 
 * Loves vacationing and seeing the local birds there
 
-**Behaviors:**
+**Behaviors**
+
+***
 
 * Goes on holiday vacations to exotic places with his Nature Club
 
-* 
+* Takes care of his Cockatoo
 
 * 
 
-**Needs & Goals:**
+**Needs & Goals**
+
+***
 
 * Would love to develop his new hobby of bird watching
 
