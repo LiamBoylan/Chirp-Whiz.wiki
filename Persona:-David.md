@@ -22,9 +22,9 @@
 
 * Goes on holiday vacations to exotic places with his Nature Club
 
-* Finishes homework quickly so that she has more time to draw or research uncommon birds online
+* 
 
-* Takes breaks from her hobbies often or ends early when her parakeet starts seeking attention
+* 
 
 **Needs & Goals:**
 
