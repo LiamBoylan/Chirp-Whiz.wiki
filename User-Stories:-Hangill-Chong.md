@@ -11,9 +11,9 @@
 * As a student solving an animal quiz book, I want to be able to choose the questions by a certain category such as location, size of the animals or color so that I can get the knowledge from the questions that I have interested in.
 
 * As a gamer, I would like to get some game money or game point if I do the right plays so that I would be more interested in playing games. 
- 
 
+* As a bird lover, I want to study what kind of bird is endangered worldwide so that I can satisfy my curiosity.
 
+* As a person collecting photos of birds, I want to know which birds appear a lot around where I live so that I can go to find the birds.
 
-
-
+* As a friend of someone who is a bird owner, I need to learn more about birds so that we can talk about the same topic and get close to each other.
