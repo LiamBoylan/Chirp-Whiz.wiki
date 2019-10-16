@@ -10,8 +10,6 @@
 
 * Works for an investment firm
 
-* Loves to go on vacations to new and different places each time, never the same place
-
 * Loves birds as a small hobby
 
 * Owns a Cockatoo
