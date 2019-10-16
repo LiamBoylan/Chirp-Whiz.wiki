@@ -6,11 +6,11 @@
 
 * As a person interested in birds, I want to hear various sounds of birds so that I can distinguish the species of birds by the sound. 
 
-* As a person who loves quizzes, I want to use a quiz app that has the different levels of questions so that I can test myself. 
+* As a person who loves quizzes, I want to use a quiz app that has different levels of questions so that I can test myself. 
 
-* As a student solving an animal quiz book, I want to be able to choose the questions by the certain category such as location, size of the animals or color so that I can get the knowledge from the questions that I have interested in.
+* As a student solving an animal quiz book, I want to be able to choose the questions by a certain category such as location, size of the animals or color so that I can get the knowledge from the questions that I have interested in.
 
-* As a gamer, I would like to get some game money or game point if I do the right activities so that I would be more interested in playing games. 
+* As a gamer, I would like to get some game money or game point if I do the right plays so that I would be more interested in playing games. 
  
 
 
