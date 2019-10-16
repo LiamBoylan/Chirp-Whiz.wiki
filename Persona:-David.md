@@ -28,7 +28,7 @@
 
 * Takes care of his Cockatoo
 
-* 
+* Looks up bird information during work hours when hes bored
 
 **Needs & Goals**
 
