@@ -1,9 +1,9 @@
 * As a mobile game player I want to play a fast paced game so that I can learn something new.
-* As a bird watcher I want to use an app so that I can see lots of different types of birds.
+* **As a bird watcher I want to use an app so that I can see lots of different types of birds.**
 * As a person interested in nature I want to experience nature from the comfort of my own home so that I don't have to travel.
 * As a high schooler I want to play an easy to understand game so that I can entertain myself without using too much effort.
 * As a person interested in birds I want to learn more about birds so that I can satisfy my curiosity.
-* As a person interested in perceptual learning I want to experience perceptual learning so that I can explore this interesting method of learning.
+* **As a person interested in perceptual learning I want to experience perceptual learning so that I can explore this interesting method of learning.**
 * As a bird owner I want to learn more about birds so that I can appreciate my pet birds even better.
 * As a gamer I want to play a visually appealing game so that I can enjoy the look of the game that I am playing.
 * As a social media user I want to create an account on a themed website so that I can socialize with others who also enjoy that specific theme.
