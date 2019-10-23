@@ -4,7 +4,7 @@
 
 * As a student who loves to study about birds, I want to be able to see the categorized information of birds by location so that I can simply get the information of the bird by location.
 
-* As a person interested in birds, I want to hear various sounds of birds so that I can distinguish the species of birds by the sound. 
+* **As a person interested in birds, I want to hear various sounds of birds so that I can distinguish the species of birds by the sound.** 
 
 * As a person who loves quizzes, I want to use a quiz app that has different levels of questions so that I can test myself. 
 
