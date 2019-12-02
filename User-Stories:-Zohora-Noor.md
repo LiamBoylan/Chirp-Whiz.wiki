@@ -1,6 +1,6 @@
 * As a birder without pet birds I want to spend hours seeing pictures of pet birds so that I can be entertained.
 
-* **As a nature lover I want to hear birds singing in the morning so that I can feel relaxed.**
+* As a nature lover I want to hear birds singing in the morning so that I can feel relaxed.
 
 * As a gamer I want to have short games to play so that I'm not bored in my idle times if the day.
 
