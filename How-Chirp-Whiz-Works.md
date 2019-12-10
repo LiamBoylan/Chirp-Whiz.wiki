@@ -1,5 +1,7 @@
 # The Idea
 
+# What to Do
+
 1. Make an account
 
 2. Try out the Tutorial
