@@ -1,4 +1,6 @@
-The Wiki is a great place to start if you want to know about the process in making the app. 
+Welcome to the Chirp-Whiz wiki!
+
+Here is a great place to start if you want to know more about the process of making the app or any other related details. 
 
 You can check out the app here: [Chirp Whiz](http://chirp-whiz-20191115172533-hostingbucket-myenv.s3-website.us-east-2.amazonaws.com/) 
 
