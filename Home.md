@@ -1,6 +1,7 @@
+# Welcome to the Chirp-Whiz wiki!
+
 <img src="https://creazilla-store.fra1.digitaloceanspaces.com/silhouettes/2866/blackbird-silhouette-fd8c25-md.png?fbclid=IwAR2HW_d-RMVInLsyYkwwzUCU4pzRJ5FIInONHa8c3bpIwmB77vvMdkyuVk0" alt="Bird Silhouette" width="200"/>  
 
-Welcome to the Chirp-Whiz wiki!
 
 Here is a great place to start if you want to know more about the process of making the app or any other related details. 
 
